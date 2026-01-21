@@ -14,4 +14,7 @@ public class Order {
 
     @Column(name = "order_date", nullable = false)
     String orderDate;
+
+    @Column(name = "quantity")
+    Integer quantity;
 }
